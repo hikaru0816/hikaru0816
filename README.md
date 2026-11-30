@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Hikaru 👋
 
-<!--
-**hikaru0816/hikaru0816** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+フロントエンド中心の Web エンジニアです。最近はサーバーサイドや AI エージェントを使った開発の自動化にも取り組んでいます。
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+
+<!-- NOW:START -->
+## Now
+
+- 個人プロダクト用の共通雛形とデザインシステムを開発中
+- AI エージェント(Claude Code / Codex)での開発自動化を整備中
+<!-- NOW:END -->
+
+## Activity
+
+![Metrics](./metrics.svg)
